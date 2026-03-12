@@ -4,7 +4,8 @@ Uma página simples de perfil pessoal com links para redes sociais, criada com H
 
 ## Pré-visualização
 
-![Pré-visualização do perfil](assets/images/preview.png)
+<img width="739" height="784" alt="{B5717377-7DC7-4A76-8ED3-31096459A661}" src="https://github.com/user-attachments/assets/2d20c0f2-5752-4441-8c78-d0aad88ea603" />
+
 
 ## Tecnologias Utilizadas
 
